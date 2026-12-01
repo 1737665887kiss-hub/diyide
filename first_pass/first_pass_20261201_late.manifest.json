@@ -1,0 +1,29 @@
+{
+  "date": "20261201",
+  "slot": "late",
+  "stage": "终版",
+  "generated_at": "2026-12-01T18:12:28+08:00",
+  "matches": 6,
+  "model_version": "dc-2026.10",
+  "source_repo": "1737665887kiss-hub/diyide",
+  "injury_coverage": {
+    "stage": "终版",
+    "matches": 6,
+    "covered_matches": 0,
+    "no_info_matches": 6,
+    "no_info_ids": [
+      "002",
+      "003",
+      "004",
+      "005",
+      "006",
+      "007"
+    ],
+    "sources": [],
+    "source_count": 0,
+    "evidence_level": 4,
+    "status": "无伤资源（汇总未发布）"
+  },
+  "notes": "终版：伤停覆盖 0/6 场；6 场标注「无」（编号 002,003,004,005,006,007），终版仍无伤停源（汇总未发布），属数据缺口，请人工确认；伤停来源链接缺失",
+  "reject_reason": null
+}
