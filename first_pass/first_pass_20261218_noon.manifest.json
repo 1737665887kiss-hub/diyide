@@ -1,0 +1,33 @@
+{
+  "date": "20261218",
+  "slot": "noon",
+  "stage": "首发版",
+  "generated_at": "2026-12-18T12:00:42+08:00",
+  "matches": 8,
+  "model_version": "dc-2026.10",
+  "source_repo": "1737665887kiss-hub/diyide",
+  "injury_coverage": {
+    "stage": "首发版",
+    "matches": 8,
+    "covered_matches": 0,
+    "no_info_matches": 8,
+    "no_info_ids": [
+      "001",
+      "002",
+      "003",
+      "004",
+      "005",
+      "006",
+      "007",
+      "008"
+    ],
+    "sources": [
+      "https://www.vipc.cn/article/69aa7772bd801f0012f8ff07?in=home_recommend_1"
+    ],
+    "source_count": 1,
+    "evidence_level": 4,
+    "status": "单源，另一源未发布"
+  },
+  "notes": "首发版：伤停覆盖 0/8 场；8 场标注「无」（编号 001,002,003,004,005,006,007,008），仅单源（另一源未发布），终版会复核",
+  "reject_reason": null
+}
