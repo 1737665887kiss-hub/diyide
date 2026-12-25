@@ -2,7 +2,7 @@
   "date": "20261225",
   "slot": "noon",
   "stage": "首发版",
-  "generated_at": "2026-12-25T12:01:14+08:00",
+  "generated_at": "2026-12-25T12:13:06+08:00",
   "matches": 0,
   "model_version": "dc-2026.10",
   "source_repo": "1737665887kiss-hub/diyide",
@@ -12,13 +12,11 @@
     "covered_matches": 0,
     "no_info_matches": 0,
     "no_info_ids": [],
-    "sources": [
-      "https://www.vipc.cn/article/694e083b716e370012f9ced4"
-    ],
-    "source_count": 1,
+    "sources": [],
+    "source_count": 0,
     "evidence_level": 4,
     "status": "无比赛日"
   },
-  "notes": "首发版：无比赛日（matches=0），仅表头",
+  "notes": "首发版：无比赛日（matches=0），仅表头；伤停来源链接缺失",
   "reject_reason": null
 }
