@@ -1,0 +1,28 @@
+{
+  "date": "20261228",
+  "slot": "late",
+  "stage": "终版",
+  "generated_at": "2026-12-28T18:05:32+08:00",
+  "matches": 2,
+  "model_version": "dc-2026.10",
+  "source_repo": "1737665887kiss-hub/diyide",
+  "injury_coverage": {
+    "stage": "终版",
+    "matches": 2,
+    "covered_matches": 0,
+    "no_info_matches": 2,
+    "no_info_ids": [
+      "002",
+      "003"
+    ],
+    "sources": [
+      "https://www.vipc.cn/article/6b31c6837c59a252d7282a6a",
+      "http://sports.sina.com.cn/lottery/superis/ft/"
+    ],
+    "source_count": 2,
+    "evidence_level": 4,
+    "status": "双源确认无公开伤停"
+  },
+  "notes": "终版：伤停覆盖 0/2 场；2 场标注「无」（编号 002,003）；已检索多个来源，但未覆盖的场次不作为「无伤停」认定，属数据缺口",
+  "reject_reason": null
+}
