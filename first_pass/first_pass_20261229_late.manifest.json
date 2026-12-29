@@ -1,0 +1,24 @@
+{
+  "date": "20261229",
+  "slot": "late",
+  "stage": "终版",
+  "generated_at": "2026-12-29T18:05:40+08:00",
+  "matches": 15,
+  "model_version": "dc-2026.10",
+  "source_repo": "1737665887kiss-hub/diyide",
+  "injury_coverage": {
+    "stage": "终版",
+    "matches": 15,
+    "covered_matches": 15,
+    "no_info_matches": 0,
+    "no_info_ids": [],
+    "sources": [
+      "https://www.vipc.cn/article/6b33182c7c59a252d731eeea"
+    ],
+    "source_count": 1,
+    "evidence_level": 4,
+    "status": "完整"
+  },
+  "notes": "终版：伤停覆盖 15/15 场，全部有伤停信息",
+  "reject_reason": null
+}
