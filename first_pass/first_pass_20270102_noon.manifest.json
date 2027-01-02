@@ -2,7 +2,7 @@
   "date": "20270102",
   "slot": "noon",
   "stage": "首发版",
-  "generated_at": "2027-01-02T12:00:40+08:00",
+  "generated_at": "2027-01-02T12:12:47+08:00",
   "matches": 20,
   "model_version": "dc-2026.10",
   "source_repo": "1737665887kiss-hub/diyide",
@@ -33,11 +33,13 @@
       "021",
       "022"
     ],
-    "sources": [],
-    "source_count": 0,
+    "sources": [
+      "https://www.vipc.cn/article/6adc4ae28f3ff2772439d238?in=home_recommend_14"
+    ],
+    "source_count": 1,
     "evidence_level": 4,
-    "status": "无伤资源（汇总未发布）"
+    "status": "单源，另一源未发布"
   },
-  "notes": "首发版：伤停覆盖 0/20 场；20 场标注「无」（编号 001,002,003,004,005,007,008,009,010,011,012,013…），伤停汇总尚未发布，属首发版预期内缺口；伤停来源链接缺失",
+  "notes": "首发版：伤停覆盖 0/20 场；20 场标注「无」（编号 001,002,003,004,005,007,008,009,010,011,012,013…），仅单源（另一源未发布），终版会复核",
   "reject_reason": null
 }
